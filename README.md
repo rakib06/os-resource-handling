@@ -1,4 +1,4 @@
-Sure. If your goal is to **learn Python threading properly**, here’s a realistic example where:
+Goal is to **learn Python threading properly**, here’s a realistic example where:
 
 * A `.csv` file is read.
 * Each row is processed by a worker thread.
